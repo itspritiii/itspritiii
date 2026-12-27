@@ -13,7 +13,7 @@
 
 ## 01 / Behind the Code
 
-I'm Preeti, a Computer Science Engineering student at KIIT University with a curiosity for technology and an eye for creativity.
+I'm Preeti kumari, a Computer Science Engineering student at KIIT University with a curiosity for technology and an eye for creativity.
 
 I enjoy building things that go beyond conventional software — experimenting with intelligent systems, robotics, hardware and creative interfaces.
 
