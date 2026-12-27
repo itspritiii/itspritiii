@@ -69,7 +69,7 @@ const preeti = {
 | **Apple Music Cyberdeck** | Where music, technology and creative design meet. |
 | **DSA in C** | Exploring algorithms and computational problem-solving. |
 | **Robotics & Hardware** | Experimenting with the intersection of software and the physical world. |
-
+[Explore all my projects →](https://github.com/itspritiii?tab=repositories)
 ---
 
 ## 04 / Beyond Personal Projects
