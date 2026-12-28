@@ -1,125 +1,31 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:193B3B,100:345B60&height=230&section=header&text=Preeti%20Kumari&fontSize=48&fontColor=E4EEEE&animation=fadeIn&fontAlignY=35&desc=ENGINEER%20%C3%97%20CREATOR&descSize=15&descAlignY=55"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=86B6B0&center=true&vCenter=true&width=650&lines=Somewhere+between+logic+and+imagination.;Think.+Design.+Build.;Exploring+the+intersection+of+art+and+tech."/>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-ITSPRITIII-193B3B?style=for-the-badge&logo=github&labelColor=0D1117)](https://github.com/itspritiii)
-[![FOSSASIA](https://img.shields.io/badge/OPEN_SOURCE-FOSSASIA-345B60?style=for-the-badge&labelColor=0D1117)](https://github.com/fossasia)
-
+ 
+![Preeti kumari](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Preeti%20Singh&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%7C%20AI%2FML%20%7C%20Hardware%20Builder&descAlignY=58&descSize=18&animation=fadeIn)
+ 
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/pritii.i__) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/preeti-kumari-4b8975388) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:preetisinghges@gmail.com)
+ 
 </div>
-
+ 
+# 💫 About Me
+- 🌱 I'm currently learning and building
+- 💻 I know Java, C, Python, HTML, JavaScript, SQL, Node.js, React and GitHub
+- 🚀 Interested in full stack development, DSA and AI/ML
+- 🔧 I love building cool hardware devices using tech
+- 🤝 Proud member of **FOSSASIA** open source
+ 
+# 💻 Tech Stack
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=plastic&logo=markdown&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=plastic&logo=typescript&logoColor=white) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=plastic&logo=graphql&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=plastic&logo=netlify&logoColor=%2300C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=plastic&logo=vercel&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=plastic&logo=npm&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=plastic&logo=bootstrap&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=plastic&logo=tailwind-css&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=plastic&logo=nodemon&logoColor=%23BBDEAD) ![JWT](https://img.shields.io/badge/JWT-black?style=plastic&logo=JSON%20web%20tokens) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=plastic&logo=nginx&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=plastic&logo=Apache%20Maven&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=plastic&logo=jenkins&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=plastic&logo=apache-tomcat&logoColor=black) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=plastic&logo=redis&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=plastic&logo=Hibernate&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=plastic&logo=framer&logoColor=blue) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=plastic&logo=adobe%20illustrator&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=plastic&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=plastic&logo=Keras&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Jest](https://img.shields.io/badge/-jest-%23C21325?style=plastic&logo=jest&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=plastic&logo=testing-library&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=plastic&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=plastic&logo=docker&logoColor=white) ![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=plastic&logo=eslint&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A.svg?style=plastic&logo=Gradle&logoColor=white)
+ 
+# 📊 GitHub Stats
+![](https://github-readme-stats.shion.dev/api?username=itspritiii&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=itspritiii&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=itspritiii&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+  
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+ 
 ---
-
-## 01 / Behind the Code
-
-I'm Preeti kumari, a Computer Science Engineering student at KIIT University with a curiosity for technology and an eye for creativity.
-
-I enjoy building things that go beyond conventional software — experimenting with intelligent systems, robotics, hardware and creative interfaces.
-
-For me, technology is not just about solving problems. It's also a medium for creating something meaningful.
-
-- **Education:** B.Tech in Computer Science & Engineering
-- **Core Engineering:** Java, C, JavaScript and DSA
-- **Exploring:** Artificial Intelligence, Machine Learning and Robotics
-- **Open Source:** FOSSASIA & CodeHeat Member
-- **Achievements:** Hackathon Winner
-- **Creative Interests:** Art, Design and Technology
-
-```javascript
-const preeti = {
-    role: "Engineer × Creator",
-    interests: ["AI/ML", "Robotics", "Development"],
-    mindset: "Always curious",
-    currently: "Building, learning and experimenting",
-    philosophy: "Create what you imagine."
-};
-```
-
----
-
-## 02 / Technical Toolkit
-
-**Programming Languages**
-
-<img src="https://skillicons.dev/icons?i=java,c,js&theme=dark"/>
-
-**Web Technologies**
-
-<img src="https://skillicons.dev/icons?i=html,css&theme=dark"/>
-
-**Development Environment**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu&theme=dark"/>
-
-**Exploring & Experimenting**
-
-![AI](https://img.shields.io/badge/Artificial_Intelligence-193B3B?style=for-the-badge)
-![ML](https://img.shields.io/badge/Machine_Learning-193B3B?style=for-the-badge)
-![Robotics](https://img.shields.io/badge/Robotics-193B3B?style=for-the-badge)
-![DSA](https://img.shields.io/badge/DSA-193B3B?style=for-the-badge)
-![Hardware](https://img.shields.io/badge/Hardware-193B3B?style=for-the-badge)
-
----
-
-## 03 / Things I've Built
-
-| Project | Description |
-| :--- | :--- |
-| **Apple Music Cyberdeck** | Where music, technology and creative design meet. |
-| **DSA in C** | Exploring algorithms and computational problem-solving. |
-| **Robotics & Hardware** | Experimenting with the intersection of software and the physical world. |
-[Explore all my projects →](https://github.com/itspritiii?tab=repositories)
----
-
-## 04 / Beyond Personal Projects
-
-**FOSSASIA — Organization Member**
-
-Exploring collaborative software development and open-source technologies.
-
-**CodeHeat — Team Member**
-
-Learning through community-driven development.
-
-**Hackathons**
-
-Turning ideas into practical solutions through innovation, teamwork and experimentation.
-
----
-
-## 05 / GitHub Analytics
-
-<div align="center">
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=itspritiii&show_icons=true&bg_color=0D1117&title_color=86B6B0&text_color=C9D1D9&icon_color=438A80&hide_border=true"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itspritiii&layout=compact&bg_color=0D1117&title_color=86B6B0&text_color=C9D1D9&hide_border=true"/>
-
-<img width="75%" src="https://streak-stats.demolab.com?user=itspritiii&background=0D1117&ring=438A80&fire=86B6B0&currStreakLabel=86B6B0&sideLabels=C9D1D9&currStreakNum=E4EEEE&sideNums=E4EEEE&dates=809B9F&hide_border=true"/>
-
-</div>
-
----
-
-## 06 / Contribution Journey
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=itspritiii&bg_color=0D1117&color=86B6B0&line=438A80&point=E4EEEE&area=true&area_color=193B3B&hide_border=true"/>
-
----
-
-<div align="center">
-
-<i>Not just writing code. Creating possibilities.</i>
-
-<br/><br/>
-
-<sub>D E S I G N E D &nbsp; W I T H &nbsp; C U R I O S I T Y</sub>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=itspritiii&color=345B60&style=flat-square&label=PROFILE+VIEWS"/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:193B3B,100:345B60&height=120&section=footer"/>
-
-</div>
+[![](https://komarev.com/ghpvc/?username=itspritiii&icon=5&color=1)](https://visitcount.itsvg.in)
+ 
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+ 
